@@ -76,7 +76,7 @@ I'd also add a force sensor at the wrist (ideally a compliant force flange), a h
 
 ## What I'd try first on real rings
 
-1. A robot holding the ring against fixed wheels, with a compliant force flange at the wrist. It's the closest to what I simulated, so it's the safest place to start. Old Moon in Thailand already shows a robot polishing cast rings this way.
+1. A robot holding the ring against fixed wheels, with a compliant force flange at the wrist. It's the closest to what I simulated, so it's the safest place to start. Old Moon in Thailand already shows a robot polishing cast rings this way([video](https://www.youtube.com/watch?v=IR9Wq3yQct0&themeRefresh=1)).
 2. Having an expert polisher teach the robot by controlling it remotely while feeling the force, then training the robot to copy them. That gets at the part a simulation can't judge, which is how good the finish actually looks.
 3. A small polishing tip for the area right next to the stone, where the big wheel can't reach.
 
