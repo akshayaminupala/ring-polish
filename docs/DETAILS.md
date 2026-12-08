@@ -90,6 +90,9 @@ At first it barely changed anything. It turned out MuJoCo's soft contact absorbs
 
 Tuning the controller can't fix this, because the wobble is at 50 Hz and the controller only reacts at about 5 Hz. What did work was learning the wobble pattern on each turn and cancelling it ahead of time, the same trick hard drives use. That cut the ripple from 1.41 N to 0.02 N, but it needs a fast actuator on a real machine. The simpler real fix is to keep the wheel running true.
 
+## A real-world example
+
+Old Moon, a jewelry machinery maker in Thailand, showed a multi-tool machine at the 2024 Bangkok Gems & Jewelry Fair: a 6-axis arm moves the ring between several polishing stations with different tools, polishing it straight from casting, with a quick hand touch-up at the end([video](https://www.youtube.com/watch?v=dHloeR4PRCo)). 
 
 ## Where everything is
 
