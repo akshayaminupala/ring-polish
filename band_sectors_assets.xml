@@ -1,0 +1,40 @@
+<mujoco>
+  <asset>
+    <mesh name="band_00" file="band_sectors/band_00.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_01" file="band_sectors/band_01.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_02" file="band_sectors/band_02.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_03" file="band_sectors/band_03.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_04" file="band_sectors/band_04.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_05" file="band_sectors/band_05.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_06" file="band_sectors/band_06.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_07" file="band_sectors/band_07.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_08" file="band_sectors/band_08.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_09" file="band_sectors/band_09.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_10" file="band_sectors/band_10.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_11" file="band_sectors/band_11.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_12" file="band_sectors/band_12.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_13" file="band_sectors/band_13.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_14" file="band_sectors/band_14.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_15" file="band_sectors/band_15.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_16" file="band_sectors/band_16.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_17" file="band_sectors/band_17.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_18" file="band_sectors/band_18.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_19" file="band_sectors/band_19.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_20" file="band_sectors/band_20.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_21" file="band_sectors/band_21.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_22" file="band_sectors/band_22.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_23" file="band_sectors/band_23.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_24" file="band_sectors/band_24.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_25" file="band_sectors/band_25.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_26" file="band_sectors/band_26.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_27" file="band_sectors/band_27.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_28" file="band_sectors/band_28.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_29" file="band_sectors/band_29.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_30" file="band_sectors/band_30.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_31" file="band_sectors/band_31.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_32" file="band_sectors/band_32.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_33" file="band_sectors/band_33.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_34" file="band_sectors/band_34.stl" scale="0.001 0.001 0.001"/>
+    <mesh name="band_35" file="band_sectors/band_35.stl" scale="0.001 0.001 0.001"/>
+  </asset>
+</mujoco>

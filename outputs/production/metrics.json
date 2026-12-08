@@ -1,0 +1,1750 @@
+{
+  "limit_finding": {
+    "ev": {
+      "mean": 23.48942936601744,
+      "std": 21.752570049792734,
+      "cv": 0.9260578326888839,
+      "pct_within20": 4.934340158580178,
+      "pct_ge_half": 58.66503555613551,
+      "pct_reached": 97.75675294878755,
+      "mean_reached": 24.028446790088257,
+      "cv_reached": 0.9032789885506589,
+      "per_face": {
+        "outer face": {
+          "mean_x": 0.5961389344485365,
+          "cv": 0.9758748628320181,
+          "pct_ge_half": 51.9470503311267,
+          "pct_within20": 7.380764179666035
+        },
+        "+Z side face": {
+          "mean_x": 1.2821893859638243,
+          "cv": 0.7759268158851237,
+          "pct_ge_half": 64.90870848003648,
+          "pct_within20": 4.471136267656096
+        },
+        "-Z side face": {
+          "mean_x": 1.2851710198353128,
+          "cv": 0.7737712382061781,
+          "pct_ge_half": 64.96642554193268,
+          "pct_within20": 2.773351989928859
+        },
+        "shoulders (+-45 deg of stone, incl. bridge)": {
+          "mean_x": 0.024927464854153803,
+          "cv": 2.2526688946164324,
+          "pct_ge_half": 0.0,
+          "pct_within20": 0.0
+        }
+      },
+      "hots": {
+        "1.5": [
+          {
+            "face": "outer",
+            "from_deg": 104.3,
+            "to_deg": 118.7,
+            "peak_x_mean": 3.02,
+            "area_mm2": 4.44,
+            "dominant_phase": "probe",
+            "dominant_share": 0.71
+          },
+          {
+            "face": "outer",
+            "from_deg": 240.6,
+            "to_deg": 255.9,
+            "peak_x_mean": 3.12,
+            "area_mm2": 4.72,
+            "dominant_phase": "probe",
+            "dominant_share": 0.69
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 105.9,
+            "peak_x_mean": 3.07,
+            "area_mm2": 24.95,
+            "dominant_phase": "probe",
+            "dominant_share": 0.65
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 254.0,
+            "to_deg": 360.0,
+            "peak_x_mean": 3.12,
+            "area_mm2": 24.98,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 105.6,
+            "peak_x_mean": 3.12,
+            "area_mm2": 24.88,
+            "dominant_phase": "probe",
+            "dominant_share": 0.65
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 253.5,
+            "to_deg": 360.0,
+            "peak_x_mean": 3.12,
+            "area_mm2": 25.09,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          }
+        ],
+        "2.0": [
+          {
+            "face": "outer",
+            "from_deg": 111.8,
+            "to_deg": 116.6,
+            "peak_x_mean": 3.02,
+            "area_mm2": 1.5,
+            "dominant_phase": "probe",
+            "dominant_share": 0.77
+          },
+          {
+            "face": "outer",
+            "from_deg": 242.3,
+            "to_deg": 255.6,
+            "peak_x_mean": 3.12,
+            "area_mm2": 4.07,
+            "dominant_phase": "probe",
+            "dominant_share": 0.67
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 86.1,
+            "peak_x_mean": 3.07,
+            "area_mm2": 20.29,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 274.0,
+            "to_deg": 360.0,
+            "peak_x_mean": 3.12,
+            "area_mm2": 20.27,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 86.0,
+            "peak_x_mean": 3.12,
+            "area_mm2": 20.27,
+            "dominant_phase": "probe",
+            "dominant_share": 0.65
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 273.8,
+            "to_deg": 360.0,
+            "peak_x_mean": 3.12,
+            "area_mm2": 20.32,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          }
+        ]
+      },
+      "hot_area": {
+        "1.5": 35.754733398807616,
+        "2.0": 26.318437348354358
+      }
+    },
+    "ev_s": {
+      "mean": 23.488322741541186,
+      "std": 21.362172710837097,
+      "cv": 0.9094805510763949,
+      "pct_within20": 4.384482367486193,
+      "pct_ge_half": 64.18196811396324,
+      "pct_reached": 97.75675294878755,
+      "mean_reached": 24.02731477164156,
+      "cv_reached": 0.8866607440173279,
+      "per_face": {
+        "outer face": {
+          "mean_x": 0.5961683715663687,
+          "cv": 0.9095499637937605,
+          "pct_ge_half": 67.14643636845106,
+          "pct_within20": 5.581885308069076
+        },
+        "+Z side face": {
+          "mean_x": 1.282189334571357,
+          "cv": 0.7673457860047391,
+          "pct_ge_half": 64.77431964769012,
+          "pct_within20": 3.9323042622068227
+        },
+        "-Z side face": {
+          "mean_x": 1.2851351055394225,
+          "cv": 0.7642659693428613,
+          "pct_ge_half": 64.7127213591355,
+          "pct_within20": 3.6978461607148327
+        },
+        "shoulders (+-45 deg of stone, incl. bridge)": {
+          "mean_x": 0.027622751712208734,
+          "cv": 2.0725626458048465,
+          "pct_ge_half": 0.0,
+          "pct_within20": 0.0
+        }
+      },
+      "hots": {
+        "1.5": [
+          {
+            "face": "outer",
+            "from_deg": 105.7,
+            "to_deg": 121.1,
+            "peak_x_mean": 2.13,
+            "area_mm2": 4.73,
+            "dominant_phase": "probe",
+            "dominant_share": 0.74
+          },
+          {
+            "face": "outer",
+            "from_deg": 238.8,
+            "to_deg": 256.1,
+            "peak_x_mean": 2.36,
+            "area_mm2": 5.33,
+            "dominant_phase": "probe",
+            "dominant_share": 0.7
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 102.9,
+            "peak_x_mean": 2.61,
+            "area_mm2": 24.25,
+            "dominant_phase": "probe",
+            "dominant_share": 0.65
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 256.0,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.62,
+            "area_mm2": 24.51,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 101.6,
+            "peak_x_mean": 2.63,
+            "area_mm2": 23.95,
+            "dominant_phase": "probe",
+            "dominant_share": 0.65
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 253.2,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.63,
+            "area_mm2": 25.17,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          }
+        ],
+        "2.0": [
+          {
+            "face": "outer",
+            "from_deg": 110.1,
+            "to_deg": 116.9,
+            "peak_x_mean": 2.13,
+            "area_mm2": 2.1,
+            "dominant_phase": "probe",
+            "dominant_share": 0.75
+          },
+          {
+            "face": "outer",
+            "from_deg": 241.7,
+            "to_deg": 251.8,
+            "peak_x_mean": 2.36,
+            "area_mm2": 3.11,
+            "dominant_phase": "probe",
+            "dominant_share": 0.71
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 83.4,
+            "peak_x_mean": 2.61,
+            "area_mm2": 19.65,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 276.5,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.62,
+            "area_mm2": 19.69,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 82.4,
+            "peak_x_mean": 2.63,
+            "area_mm2": 19.43,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 275.7,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.63,
+            "area_mm2": 19.87,
+            "dominant_phase": "probe",
+            "dominant_share": 0.64
+          }
+        ]
+      },
+      "hot_area": {
+        "1.5": 35.824996532489976,
+        "2.0": 27.825730523727618
+      }
+    },
+    "plateau": {
+      "outer": 12.859341128930572,
+      "side+Z": 52.51675139346908,
+      "side-Z": 52.08218200072295
+    },
+    "tg": {
+      "mean": 36.80255022737639,
+      "cv": 0.49646786211796756,
+      "within20": 12.172706996577768,
+      "ge_half": 68.92985291033504,
+      "hot15": 13.252488546059233,
+      "hot2": 0.0,
+      "area_mm2": 175.60837379127315
+    },
+    "tg_s": {
+      "mean": 36.71115800163113,
+      "cv": 0.4803735323472067,
+      "within20": 13.443031498081181,
+      "ge_half": 67.26086013112781,
+      "hot15": 10.71898045346218,
+      "hot2": 0.0,
+      "area_mm2": 175.60837379127315
+    },
+    "cov": {
+      "outer face": {
+        "area_mm2": 111.69267698836568,
+        "covered_mm2": 91.6014776638835,
+        "pct": 82.01207109882867
+      },
+      "+Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 73.04182776852997,
+        "pct": 79.8987569655187
+      },
+      "-Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 72.82239564664039,
+        "pct": 79.65872526980533
+      },
+      "shoulders (+-45 deg of stone, incl. bridge)": {
+        "area_mm2": 91.36270569536089,
+        "covered_mm2": 27.910511176077073,
+        "pct": 30.54912938890149
+      },
+      "inner face (finger side)": {
+        "area_mm2": 94.74288209235901,
+        "covered_mm2": 0.0,
+        "pct": 0.0
+      },
+      "all exterior band surface": {
+        "area_mm2": 301.28724958829156,
+        "covered_mm2": 237.46570107905384,
+        "pct": 78.81704300581929
+      },
+      "_reach_outer": [
+        153.3684276224143,
+        206.70601035946956
+      ],
+      "_reach_side+Z": [
+        155.07234972875278,
+        204.572514941861
+      ],
+      "_reach_side-Z": [
+        155.07234972875278,
+        205.53205788065227
+      ]
+    },
+    "force": {
+      "polishing_filtered_pct_outside": 0.0,
+      "polishing_raw_pct_outside": 0.0,
+      "incl_ramp_in_filtered_pct_outside": 9.186481271830585,
+      "incl_ramp_in_raw_pct_outside": 9.132600702938982
+    },
+    "prong": {
+      "outer": {
+        "steps": 1200,
+        "time_ms": 120.00000000000001,
+        "peak_raw_N": 0.1766,
+        "peak_filt_N": 0.1013,
+        "phases": [
+          "probe_A",
+          "probe_B"
+        ],
+        "only_in_probes": true
+      },
+      "side_pos": {
+        "steps": 2361,
+        "time_ms": 236.1,
+        "peak_raw_N": 0.3276,
+        "peak_filt_N": 0.1723,
+        "phases": [
+          "backoff_A",
+          "backoff_B",
+          "probe_A",
+          "probe_B"
+        ],
+        "only_in_probes": true
+      },
+      "side_neg": {
+        "steps": 2317,
+        "time_ms": 231.70000000000002,
+        "peak_raw_N": 0.3375,
+        "peak_filt_N": 0.175,
+        "phases": [
+          "backoff_A",
+          "probe_A",
+          "probe_B"
+        ],
+        "only_in_probes": true
+      }
+    },
+    "time": 93.06209999999999,
+    "contact_time": {
+      "outer": 15.040500000000002,
+      "side_pos": 24.559,
+      "side_neg": 24.616600000000002
+    },
+    "pressure": {
+      "outer": {
+        "mean_pressure_MPa": 1.009060364345854,
+        "p99_pressure_MPa": 2.3271390465040387,
+        "median_patch_span_deg": 60.38195481177533
+      },
+      "side+Z": {
+        "mean_pressure_MPa": 0.5641950046983161,
+        "p99_pressure_MPa": 1.189307120885049,
+        "median_patch_span_deg": 82.82261669927337
+      },
+      "side-Z": {
+        "mean_pressure_MPa": 0.567721013202513,
+        "p99_pressure_MPa": 1.222016231056562,
+        "median_patch_span_deg": 82.35081427437348
+      }
+    }
+  },
+  "production": {
+    "ev": {
+      "mean": 21.916941326097028,
+      "std": 17.791007234437288,
+      "cv": 0.8117468112785021,
+      "pct_within20": 4.783648722574928,
+      "pct_ge_half": 60.55336709396272,
+      "pct_reached": 91.56587079422698,
+      "mean_reached": 23.93571003693097,
+      "cv_reached": 0.720427888556861,
+      "per_face": {
+        "outer face": {
+          "mean_x": 1.1213208400090955,
+          "cv": 0.7432366921449189,
+          "pct_ge_half": 65.35980466958199,
+          "pct_within20": 2.844526623384587
+        },
+        "+Z side face": {
+          "mean_x": 0.9614214495502712,
+          "cv": 0.8150361541303898,
+          "pct_ge_half": 59.979375374852225,
+          "pct_within20": 6.1437536956420615
+        },
+        "-Z side face": {
+          "mean_x": 0.9642820911625429,
+          "cv": 0.8128363178977658,
+          "pct_ge_half": 59.731716009046515,
+          "pct_within20": 6.146384441641629
+        },
+        "shoulders (+-45 deg of stone, incl. bridge)": {
+          "mean_x": 0.008030487821371224,
+          "cv": 2.729074268774061,
+          "pct_ge_half": 0.0,
+          "pct_within20": 0.0
+        }
+      },
+      "hots": {
+        "1.5": [
+          {
+            "face": "outer",
+            "from_deg": 0.4,
+            "to_deg": 16.8,
+            "peak_x_mean": 2.67,
+            "area_mm2": 5.03,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 21.9,
+            "to_deg": 76.9,
+            "peak_x_mean": 2.57,
+            "area_mm2": 16.86,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 81.9,
+            "to_deg": 107.5,
+            "peak_x_mean": 2.51,
+            "area_mm2": 7.85,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 112.5,
+            "to_deg": 115.8,
+            "peak_x_mean": 1.73,
+            "area_mm2": 1.01,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "outer",
+            "from_deg": 254.0,
+            "to_deg": 256.5,
+            "peak_x_mean": 1.9,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.92
+          },
+          {
+            "face": "outer",
+            "from_deg": 263.2,
+            "to_deg": 266.6,
+            "peak_x_mean": 2.02,
+            "area_mm2": 1.05,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.89
+          },
+          {
+            "face": "outer",
+            "from_deg": 273.1,
+            "to_deg": 359.6,
+            "peak_x_mean": 2.69,
+            "area_mm2": 26.5,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 86.5,
+            "peak_x_mean": 2.15,
+            "area_mm2": 20.38,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 283.1,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.17,
+            "area_mm2": 18.12,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 86.2,
+            "peak_x_mean": 2.19,
+            "area_mm2": 20.32,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 274.3,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.18,
+            "area_mm2": 20.2,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          }
+        ],
+        "2.0": [
+          {
+            "face": "outer",
+            "from_deg": 3.9,
+            "to_deg": 6.6,
+            "peak_x_mean": 2.67,
+            "area_mm2": 0.84,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 23.9,
+            "to_deg": 26.0,
+            "peak_x_mean": 2.41,
+            "area_mm2": 0.68,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 34.0,
+            "to_deg": 36.3,
+            "peak_x_mean": 2.53,
+            "area_mm2": 0.73,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 44.0,
+            "to_deg": 46.1,
+            "peak_x_mean": 2.57,
+            "area_mm2": 0.66,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 54.1,
+            "to_deg": 56.1,
+            "peak_x_mean": 2.47,
+            "area_mm2": 0.63,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 73.9,
+            "to_deg": 75.8,
+            "peak_x_mean": 2.28,
+            "area_mm2": 0.6,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 83.9,
+            "to_deg": 85.8,
+            "peak_x_mean": 2.28,
+            "area_mm2": 0.6,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 93.8,
+            "to_deg": 96.1,
+            "peak_x_mean": 2.51,
+            "area_mm2": 0.73,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 104.0,
+            "to_deg": 106.0,
+            "peak_x_mean": 2.4,
+            "area_mm2": 0.63,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 284.0,
+            "to_deg": 286.0,
+            "peak_x_mean": 2.48,
+            "area_mm2": 0.64,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "outer",
+            "from_deg": 293.9,
+            "to_deg": 296.0,
+            "peak_x_mean": 2.54,
+            "area_mm2": 0.65,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 304.0,
+            "to_deg": 305.9,
+            "peak_x_mean": 2.46,
+            "area_mm2": 0.61,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 313.9,
+            "to_deg": 316.0,
+            "peak_x_mean": 2.51,
+            "area_mm2": 0.66,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 323.9,
+            "to_deg": 326.0,
+            "peak_x_mean": 2.48,
+            "area_mm2": 0.65,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 334.0,
+            "to_deg": 335.9,
+            "peak_x_mean": 2.38,
+            "area_mm2": 0.6,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 343.5,
+            "to_deg": 346.0,
+            "peak_x_mean": 2.55,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 353.8,
+            "to_deg": 356.3,
+            "peak_x_mean": 2.69,
+            "area_mm2": 0.79,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          }
+        ]
+      },
+      "hot_area": {
+        "1.5": 43.84096251802885,
+        "2.0": 6.662922607062988
+      }
+    },
+    "ev_s": {
+      "mean": 21.914991762240213,
+      "std": 17.353466589417874,
+      "cv": 0.791853667009727,
+      "pct_within20": 4.67247755390506,
+      "pct_ge_half": 61.06645475154047,
+      "pct_reached": 92.34320751173236,
+      "mean_reached": 23.73211019278909,
+      "cv_reached": 0.7088397198180478,
+      "per_face": {
+        "outer face": {
+          "mean_x": 1.121406566276755,
+          "cv": 0.7067058146234051,
+          "pct_ge_half": 66.25847900677323,
+          "pct_within20": 2.696023156730222
+        },
+        "+Z side face": {
+          "mean_x": 0.961356425497062,
+          "cv": 0.8074474329607229,
+          "pct_ge_half": 59.97260227705171,
+          "pct_within20": 5.676309473480951
+        },
+        "-Z side face": {
+          "mean_x": 0.9642423765574334,
+          "cv": 0.804588645601423,
+          "pct_ge_half": 60.331495297683006,
+          "pct_within20": 6.428879200383062
+        },
+        "shoulders (+-45 deg of stone, incl. bridge)": {
+          "mean_x": 0.009523757211096044,
+          "cv": 2.4688780626052607,
+          "pct_ge_half": 0.0,
+          "pct_within20": 0.0
+        }
+      },
+      "hots": {
+        "1.5": [
+          {
+            "face": "outer",
+            "from_deg": 0.0,
+            "to_deg": 111.2,
+            "peak_x_mean": 1.92,
+            "area_mm2": 34.06,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 271.0,
+            "to_deg": 360.0,
+            "peak_x_mean": 1.88,
+            "area_mm2": 27.26,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 87.4,
+            "peak_x_mean": 1.77,
+            "area_mm2": 20.59,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 280.3,
+            "to_deg": 360.0,
+            "peak_x_mean": 1.79,
+            "area_mm2": 18.77,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 86.5,
+            "peak_x_mean": 1.8,
+            "area_mm2": 20.39,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 277.8,
+            "to_deg": 360.0,
+            "peak_x_mean": 1.79,
+            "area_mm2": 19.36,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          }
+        ],
+        "2.0": []
+      },
+      "hot_area": {
+        "1.5": 46.609474089546225,
+        "2.0": 0.0
+      }
+    },
+    "plateau": {
+      "outer": 36.77100969469545,
+      "side+Z": 37.69008637819813,
+      "side-Z": 37.70662817455758
+    },
+    "tg": {
+      "mean": 36.013313062017744,
+      "cv": 0.20527803691038748,
+      "within20": 73.12703736981274,
+      "ge_half": 98.06555495781984,
+      "hot15": 1.9650096255082206,
+      "hot2": 0.0,
+      "area_mm2": 175.60837379127315
+    },
+    "tg_s": {
+      "mean": 35.96220692734507,
+      "cv": 0.15566603453375394,
+      "within20": 88.12353379960993,
+      "ge_half": 98.26008092627104,
+      "hot15": 0.0,
+      "hot2": 0.0,
+      "area_mm2": 175.60837379127315
+    },
+    "cov": {
+      "outer face": {
+        "area_mm2": 111.69267698836568,
+        "covered_mm2": 88.27216279665562,
+        "pct": 79.03128940660127
+      },
+      "+Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 68.71228506168399,
+        "pct": 75.16277087269583
+      },
+      "-Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 70.24420415448719,
+        "pct": 76.83850154683235
+      },
+      "shoulders (+-45 deg of stone, incl. bridge)": {
+        "area_mm2": 91.36270569536089,
+        "covered_mm2": 18.24801264193164,
+        "pct": 19.973152615223192
+      },
+      "inner face (finger side)": {
+        "area_mm2": 94.74288209235901,
+        "covered_mm2": 0.0,
+        "pct": 0.0
+      },
+      "all exterior band surface": {
+        "area_mm2": 301.28724958829156,
+        "covered_mm2": 227.22865201282676,
+        "pct": 75.41927257902027
+      },
+      "_reach_outer": [
+        144.94225151896492,
+        207.0037482153594
+      ],
+      "_reach_side+Z": [
+        147.03348184119687,
+        214.92780480508858
+      ],
+      "_reach_side-Z": [
+        145.07219519491142,
+        206.35624350635754
+      ]
+    },
+    "force": {
+      "polishing_filtered_pct_outside": 0.0,
+      "polishing_raw_pct_outside": 0.0,
+      "incl_ramp_in_filtered_pct_outside": 2.6186138613861387,
+      "incl_ramp_in_raw_pct_outside": 2.600836083608361
+    },
+    "prong": {
+      "outer": {
+        "steps": 0,
+        "time_ms": 0.0,
+        "peak_raw_N": 0.0,
+        "peak_filt_N": 0.0,
+        "phases": [],
+        "only_in_probes": true
+      },
+      "side_pos": {
+        "steps": 0,
+        "time_ms": 0.0,
+        "peak_raw_N": 0.0,
+        "peak_filt_N": 0.0,
+        "phases": [],
+        "only_in_probes": true
+      },
+      "side_neg": {
+        "steps": 0,
+        "time_ms": 0.0,
+        "peak_raw_N": 0.0,
+        "peak_filt_N": 0.0,
+        "phases": [],
+        "only_in_probes": true
+      }
+    },
+    "time": 71.6619,
+    "contact_time": {
+      "outer": 23.6273,
+      "side_pos": 16.5656,
+      "side_neg": 16.619600000000002
+    },
+    "pressure": {
+      "outer": {
+        "mean_pressure_MPa": 1.0053660199446839,
+        "p99_pressure_MPa": 2.2907636057136496,
+        "median_patch_span_deg": 60.799168983594285
+      },
+      "side+Z": {
+        "mean_pressure_MPa": 0.5722106523524431,
+        "p99_pressure_MPa": 1.2200555783573381,
+        "median_patch_span_deg": 81.3167863494979
+      },
+      "side-Z": {
+        "mean_pressure_MPa": 0.5754373811604425,
+        "p99_pressure_MPa": 1.2523184405454557,
+        "median_patch_span_deg": 81.51802851326408
+      }
+    }
+  },
+  "production_equal_time": {
+    "ev": {
+      "mean": 21.918344759798366,
+      "std": 18.114279172838074,
+      "cv": 0.8264437561937826,
+      "pct_within20": 9.134301303628277,
+      "pct_ge_half": 61.13108962896901,
+      "pct_reached": 91.56587079422698,
+      "mean_reached": 23.937242740862217,
+      "cv_reached": 0.7355692385831947,
+      "per_face": {
+        "outer face": {
+          "mean_x": 0.8986915021074106,
+          "cv": 0.7432366921449192,
+          "pct_ge_half": 64.6172880475686,
+          "pct_within20": 16.264933543407466
+        },
+        "+Z side face": {
+          "mean_x": 1.0990095686314265,
+          "cv": 0.81503615413039,
+          "pct_ge_half": 61.884179514206615,
+          "pct_within20": 4.912028693323061
+        },
+        "-Z side face": {
+          "mean_x": 1.098698093932776,
+          "cv": 0.8128363178977657,
+          "pct_ge_half": 60.63811060197438,
+          "pct_within20": 5.319815988000014
+        },
+        "shoulders (+-45 deg of stone, incl. bridge)": {
+          "mean_x": 0.008440377992646547,
+          "cv": 2.8257292538849805,
+          "pct_ge_half": 0.0,
+          "pct_within20": 0.0
+        }
+      },
+      "hots": {
+        "1.5": [
+          {
+            "face": "outer",
+            "from_deg": 3.7,
+            "to_deg": 7.5,
+            "peak_x_mean": 2.14,
+            "area_mm2": 1.19,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 13.9,
+            "to_deg": 15.9,
+            "peak_x_mean": 1.81,
+            "area_mm2": 0.65,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 23.7,
+            "to_deg": 26.3,
+            "peak_x_mean": 1.93,
+            "area_mm2": 0.81,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 33.9,
+            "to_deg": 37.1,
+            "peak_x_mean": 2.03,
+            "area_mm2": 1.0,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 43.9,
+            "to_deg": 46.4,
+            "peak_x_mean": 2.06,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 53.9,
+            "to_deg": 56.3,
+            "peak_x_mean": 1.98,
+            "area_mm2": 0.74,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 64.1,
+            "to_deg": 65.8,
+            "peak_x_mean": 1.76,
+            "area_mm2": 0.55,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 73.7,
+            "to_deg": 76.0,
+            "peak_x_mean": 1.83,
+            "area_mm2": 0.71,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 83.8,
+            "to_deg": 86.0,
+            "peak_x_mean": 1.83,
+            "area_mm2": 0.7,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 93.5,
+            "to_deg": 106.1,
+            "peak_x_mean": 2.01,
+            "area_mm2": 3.86,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 274.0,
+            "to_deg": 275.9,
+            "peak_x_mean": 1.71,
+            "area_mm2": 0.59,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.97
+          },
+          {
+            "face": "outer",
+            "from_deg": 283.7,
+            "to_deg": 286.1,
+            "peak_x_mean": 1.99,
+            "area_mm2": 0.75,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "outer",
+            "from_deg": 293.4,
+            "to_deg": 296.1,
+            "peak_x_mean": 2.04,
+            "area_mm2": 0.87,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 303.8,
+            "to_deg": 306.0,
+            "peak_x_mean": 1.97,
+            "area_mm2": 0.69,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 313.4,
+            "to_deg": 316.1,
+            "peak_x_mean": 2.01,
+            "area_mm2": 0.82,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 323.5,
+            "to_deg": 326.1,
+            "peak_x_mean": 1.99,
+            "area_mm2": 0.83,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 333.6,
+            "to_deg": 336.0,
+            "peak_x_mean": 1.91,
+            "area_mm2": 0.77,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 343.1,
+            "to_deg": 346.2,
+            "peak_x_mean": 2.04,
+            "area_mm2": 0.95,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 353.2,
+            "to_deg": 356.6,
+            "peak_x_mean": 2.15,
+            "area_mm2": 1.06,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 96.6,
+            "peak_x_mean": 2.46,
+            "area_mm2": 22.77,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 273.9,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.48,
+            "area_mm2": 20.29,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 96.0,
+            "peak_x_mean": 2.49,
+            "area_mm2": 22.62,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 273.4,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.48,
+            "area_mm2": 20.41,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          }
+        ],
+        "2.0": [
+          {
+            "face": "side+Z",
+            "from_deg": 3.3,
+            "to_deg": 6.6,
+            "peak_x_mean": 2.46,
+            "area_mm2": 0.79,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 13.3,
+            "to_deg": 16.6,
+            "peak_x_mean": 2.44,
+            "area_mm2": 0.78,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 23.3,
+            "to_deg": 26.6,
+            "peak_x_mean": 2.44,
+            "area_mm2": 0.78,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 33.3,
+            "to_deg": 36.6,
+            "peak_x_mean": 2.43,
+            "area_mm2": 0.79,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 43.4,
+            "to_deg": 46.6,
+            "peak_x_mean": 2.43,
+            "area_mm2": 0.79,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 53.3,
+            "to_deg": 56.6,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 63.5,
+            "to_deg": 66.6,
+            "peak_x_mean": 2.44,
+            "area_mm2": 0.76,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 73.3,
+            "to_deg": 76.6,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 293.9,
+            "to_deg": 296.5,
+            "peak_x_mean": 2.35,
+            "area_mm2": 0.62,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.97
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 303.6,
+            "to_deg": 306.5,
+            "peak_x_mean": 2.43,
+            "area_mm2": 0.7,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 312.6,
+            "to_deg": 316.2,
+            "peak_x_mean": 2.34,
+            "area_mm2": 0.86,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 323.6,
+            "to_deg": 326.7,
+            "peak_x_mean": 2.42,
+            "area_mm2": 0.74,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 333.2,
+            "to_deg": 336.7,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.84,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 342.7,
+            "to_deg": 356.6,
+            "peak_x_mean": 2.48,
+            "area_mm2": 3.31,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 3.4,
+            "to_deg": 6.7,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 13.4,
+            "to_deg": 16.7,
+            "peak_x_mean": 2.46,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 23.4,
+            "to_deg": 26.7,
+            "peak_x_mean": 2.44,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 33.4,
+            "to_deg": 36.8,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.81,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 43.4,
+            "to_deg": 46.7,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.81,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 53.4,
+            "to_deg": 56.7,
+            "peak_x_mean": 2.45,
+            "area_mm2": 0.8,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 63.3,
+            "to_deg": 76.2,
+            "peak_x_mean": 2.49,
+            "area_mm2": 3.06,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 293.5,
+            "to_deg": 296.6,
+            "peak_x_mean": 2.42,
+            "area_mm2": 0.76,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.97
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 303.3,
+            "to_deg": 307.4,
+            "peak_x_mean": 2.43,
+            "area_mm2": 0.97,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 313.4,
+            "to_deg": 316.1,
+            "peak_x_mean": 2.38,
+            "area_mm2": 0.66,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.99
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 323.4,
+            "to_deg": 326.3,
+            "peak_x_mean": 2.44,
+            "area_mm2": 0.71,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 333.4,
+            "to_deg": 336.7,
+            "peak_x_mean": 2.46,
+            "area_mm2": 0.81,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 343.4,
+            "to_deg": 356.7,
+            "peak_x_mean": 2.48,
+            "area_mm2": 3.16,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          }
+        ]
+      },
+      "hot_area": {
+        "1.5": 34.220192360986935,
+        "2.0": 9.048856016319515
+      }
+    },
+    "ev_s": {
+      "mean": 21.91615808880745,
+      "std": 17.774054457945375,
+      "cv": 0.8110022927340791,
+      "pct_within20": 5.936723796183775,
+      "pct_ge_half": 61.492185014254304,
+      "pct_reached": 92.34320751173236,
+      "mean_reached": 23.733373227286883,
+      "cv_reached": 0.7285576003811717,
+      "per_face": {
+        "outer face": {
+          "mean_x": 0.8987699265183309,
+          "cv": 0.7067058146234052,
+          "pct_ge_half": 65.49146731290266,
+          "pct_within20": 8.215138924230047
+        },
+        "+Z side face": {
+          "mean_x": 1.0989471219781883,
+          "cv": 0.8074474329607231,
+          "pct_ge_half": 61.17722686633452,
+          "pct_within20": 4.5765701456744665
+        },
+        "-Z side face": {
+          "mean_x": 1.098664723191843,
+          "cv": 0.8045886456014231,
+          "pct_ge_half": 61.4670744061644,
+          "pct_within20": 4.952062497839008
+        },
+        "shoulders (+-45 deg of stone, incl. bridge)": {
+          "mean_x": 0.010006187226474592,
+          "cv": 2.5649183678951797,
+          "pct_ge_half": 0.0,
+          "pct_within20": 0.0
+        }
+      },
+      "hots": {
+        "1.5": [
+          {
+            "face": "outer",
+            "from_deg": 3.2,
+            "to_deg": 10.1,
+            "peak_x_mean": 1.54,
+            "area_mm2": 2.14,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 94.8,
+            "to_deg": 102.2,
+            "peak_x_mean": 1.54,
+            "area_mm2": 2.29,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "outer",
+            "from_deg": 351.8,
+            "to_deg": 357.2,
+            "peak_x_mean": 1.51,
+            "area_mm2": 1.67,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 99.2,
+            "peak_x_mean": 2.03,
+            "area_mm2": 23.37,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 273.7,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.04,
+            "area_mm2": 20.33,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 95.2,
+            "peak_x_mean": 2.05,
+            "area_mm2": 22.44,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 271.9,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.03,
+            "area_mm2": 20.76,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          }
+        ],
+        "2.0": [
+          {
+            "face": "side+Z",
+            "from_deg": 0.0,
+            "to_deg": 76.0,
+            "peak_x_mean": 2.03,
+            "area_mm2": 17.91,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 302.3,
+            "to_deg": 312.9,
+            "peak_x_mean": 2.03,
+            "area_mm2": 2.5,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          },
+          {
+            "face": "side+Z",
+            "from_deg": 325.0,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.04,
+            "area_mm2": 8.25,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 0.0,
+            "to_deg": 73.9,
+            "peak_x_mean": 2.05,
+            "area_mm2": 17.41,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 296.4,
+            "to_deg": 311.7,
+            "peak_x_mean": 2.03,
+            "area_mm2": 3.62,
+            "dominant_phase": "polishing",
+            "dominant_share": 0.98
+          },
+          {
+            "face": "side-Z",
+            "from_deg": 325.5,
+            "to_deg": 360.0,
+            "peak_x_mean": 2.03,
+            "area_mm2": 8.15,
+            "dominant_phase": "polishing",
+            "dominant_share": 1.0
+          }
+        ]
+      },
+      "hot_area": {
+        "1.5": 30.861848952379457,
+        "2.0": 19.194044760800615
+      }
+    },
+    "plateau": {
+      "outer": 29.472305176355107,
+      "side+Z": 43.08663802018201,
+      "side-Z": 42.96549080938675
+    },
+    "tg": {
+      "mean": 35.89771438805823,
+      "cv": 0.24874646298742312,
+      "within20": 50.65828536166444,
+      "ge_half": 98.26775533768858,
+      "hot15": 0.07338507949624469,
+      "hot2": 0.0,
+      "area_mm2": 175.60837379127315
+    },
+    "tg_s": {
+      "mean": 35.850642019698,
+      "cv": 0.21915514381665963,
+      "within20": 45.19451960396659,
+      "ge_half": 98.27714004606526,
+      "hot15": 0.0,
+      "hot2": 0.0,
+      "area_mm2": 175.60837379127315
+    },
+    "cov": {
+      "outer face": {
+        "area_mm2": 111.69267698836568,
+        "covered_mm2": 88.27216279665562,
+        "pct": 79.03128940660127
+      },
+      "+Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 68.71228506168399,
+        "pct": 75.16277087269583
+      },
+      "-Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 70.24420415448719,
+        "pct": 76.83850154683235
+      },
+      "shoulders (+-45 deg of stone, incl. bridge)": {
+        "area_mm2": 91.36270569536089,
+        "covered_mm2": 18.24801264193164,
+        "pct": 19.973152615223192
+      },
+      "inner face (finger side)": {
+        "area_mm2": 94.74288209235901,
+        "covered_mm2": 0.0,
+        "pct": 0.0
+      },
+      "all exterior band surface": {
+        "area_mm2": 301.28724958829156,
+        "covered_mm2": 227.22865201282676,
+        "pct": 75.41927257902027
+      },
+      "_reach_outer": [
+        144.94225151896492,
+        207.0037482153594
+      ],
+      "_reach_side+Z": [
+        147.03348184119687,
+        214.92780480508858
+      ],
+      "_reach_side-Z": [
+        145.07219519491142,
+        206.35624350635754
+      ]
+    },
+    "force": {
+      "polishing_filtered_pct_outside": 0.0,
+      "polishing_raw_pct_outside": 0.0,
+      "incl_ramp_in_filtered_pct_outside": 2.6186138613861387,
+      "incl_ramp_in_raw_pct_outside": 2.600836083608361
+    },
+    "prong": {
+      "outer": {
+        "steps": 0,
+        "time_ms": 0.0,
+        "peak_raw_N": 0.0,
+        "peak_filt_N": 0.0,
+        "phases": [],
+        "only_in_probes": true
+      },
+      "side_pos": {
+        "steps": 0,
+        "time_ms": 0.0,
+        "peak_raw_N": 0.0,
+        "peak_filt_N": 0.0,
+        "phases": [],
+        "only_in_probes": true
+      },
+      "side_neg": {
+        "steps": 0,
+        "time_ms": 0.0,
+        "peak_raw_N": 0.0,
+        "peak_filt_N": 0.0,
+        "phases": [],
+        "only_in_probes": true
+      }
+    },
+    "time": 71.6619,
+    "contact_time": {
+      "outer": 23.6273,
+      "side_pos": 16.5656,
+      "side_neg": 16.619600000000002
+    },
+    "pressure": {
+      "outer": {
+        "mean_pressure_MPa": 1.0053660199446839,
+        "p99_pressure_MPa": 2.2907636057136496,
+        "median_patch_span_deg": 60.799168983594285
+      },
+      "side+Z": {
+        "mean_pressure_MPa": 0.5722106523524431,
+        "p99_pressure_MPa": 1.2200555783573381,
+        "median_patch_span_deg": 81.3167863494979
+      },
+      "side-Z": {
+        "mean_pressure_MPa": 0.5754373811604425,
+        "p99_pressure_MPa": 1.2523184405454557,
+        "median_patch_span_deg": 81.51802851326408
+      }
+    }
+  }
+}

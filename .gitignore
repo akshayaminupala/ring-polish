@@ -1,0 +1,19 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Files over 20 MB (git can't filter by size, so they are listed by name).
+# These are per-step simulation logs; every script regenerates them:
+#   polish_run.py, production.py, vibration_test.py, corner_pass_sim.py
+polish_log.csv
+polish_log_side_pos.csv
+polish_log_side_neg.csv
+production_outer.csv
+production_side_pos.csv
+production_side_neg.csv
+outputs/vibration/*.csv
+outputs/corner_pass_sim/*.csv

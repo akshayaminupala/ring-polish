@@ -1,0 +1,7 @@
+# Python 3.10 (tested with 3.10.6)
+mujoco==3.17.0
+numpy==2.2.6
+scipy==1.15.3
+trimesh==5.2.2
+matplotlib==3.10.9
+pillow==12.3.0

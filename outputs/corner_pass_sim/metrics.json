@@ -1,0 +1,157 @@
+{
+ "force": {
+  "corner_pos": {
+   "polishing_filt": {
+    "out_pct": 0.0,
+    "mean": 7.498245547185145,
+    "std": 0.16938635646149872,
+    "min": 6.9653,
+    "max": 7.9343
+   },
+   "polishing_raw": {
+    "out_pct": 0.0,
+    "mean": 7.498339473601949,
+    "std": 0.17540492667570073,
+    "min": 6.9274,
+    "max": 7.947
+   },
+   "incl_ramp_filt": {
+    "out_pct": 5.078636319234151,
+    "mean": 7.182374419263455,
+    "std": 1.3539888470556096,
+    "min": 0.001,
+    "max": 7.9343
+   },
+   "incl_ramp_raw": {
+    "out_pct": 5.0512845560222726,
+    "mean": 7.184584820748267,
+    "std": 1.3491786688154632,
+    "min": 0.0317,
+    "max": 7.947
+   },
+   "head_contact_steps": 0,
+   "head_force_max_N": 0.0,
+   "slide_sweep_mm": [
+    12.57166,
+    12.61732
+   ],
+   "head_dist_min_mm": 0.7946162655762785,
+   "head_dist_min_sweep_mm": 0.7946162655762785,
+   "head_dist_min_at": {
+    "time": 7.809999999995137,
+    "phase": "sweep"
+   }
+  },
+  "corner_neg": {
+   "polishing_filt": {
+    "out_pct": 0.0,
+    "mean": 7.498245550311024,
+    "std": 0.16940223810522467,
+    "min": 6.9653,
+    "max": 7.9341
+   },
+   "polishing_raw": {
+    "out_pct": 0.0,
+    "mean": 7.498339305846436,
+    "std": 0.17542267213290305,
+    "min": 6.9273,
+    "max": 7.9468
+   },
+   "incl_ramp_filt": {
+    "out_pct": 5.078636319234151,
+    "mean": 7.182370553873205,
+    "std": 1.3540000337206055,
+    "min": 0.001,
+    "max": 7.9341
+   },
+   "incl_ramp_raw": {
+    "out_pct": 5.0512845560222726,
+    "mean": 7.184580798085378,
+    "std": 1.3491901253043121,
+    "min": 0.0317,
+    "max": 7.9468
+   },
+   "head_contact_steps": 0,
+   "head_force_max_N": 0.0,
+   "slide_sweep_mm": [
+    12.57166,
+    12.61734
+   ],
+   "head_dist_min_mm": 0.7946186231591638,
+   "head_dist_min_sweep_mm": 0.7946186231591638,
+   "head_dist_min_at": {
+    "time": 7.809999999995137,
+    "phase": "sweep"
+   }
+  }
+ },
+ "coverage": {
+  "production": {
+   "shoulders_60_all": 68.69715360346007,
+   "shoulders_60_outer": 65.31694980387798,
+   "shoulders_60_side+Z": 68.18418650198066,
+   "shoulders_60_side-Z": 73.60334792117531,
+   "strip_10_all": 0.0,
+   "strip_10_outer": 0.0,
+   "strip_10_side+Z": 0.0,
+   "strip_10_side-Z": 0.0
+  },
+  "corner_pass_alone": {
+   "shoulders_60_all": 60.611699334372645,
+   "shoulders_60_outer": 0.0,
+   "shoulders_60_side+Z": 100.0,
+   "shoulders_60_side-Z": 100.0,
+   "strip_10_all": 60.706349495833415,
+   "strip_10_outer": 0.0,
+   "strip_10_side+Z": 100.0,
+   "strip_10_side-Z": 100.0
+  },
+  "production_plus_corner": {
+   "shoulders_60_all": 86.33893590874098,
+   "shoulders_60_outer": 65.31694980387798,
+   "shoulders_60_side+Z": 100.0,
+   "shoulders_60_side-Z": 100.0,
+   "strip_10_all": 60.706349495833415,
+   "strip_10_outer": 0.0,
+   "strip_10_side+Z": 100.0,
+   "strip_10_side-Z": 100.0
+  },
+  "corner_geometric_footprint": {
+   "shoulders_60_all": 98.41305410104833,
+   "shoulders_60_outer": 96.71762973621018,
+   "shoulders_60_side+Z": 99.51481969038905,
+   "shoulders_60_side-Z": 99.51481969038906,
+   "strip_10_all": 90.46659732916395,
+   "strip_10_outer": 80.23402454781575,
+   "strip_10_side+Z": 97.08987713379689,
+   "strip_10_side-Z": 97.08987713379689
+  },
+  "production_plus_corner_geometric": {
+   "shoulders_60_all": 98.41305410104833,
+   "shoulders_60_outer": 96.71762973621018,
+   "shoulders_60_side+Z": 99.51481969038905,
+   "shoulders_60_side-Z": 99.51481969038906,
+   "strip_10_all": 90.46659732916395,
+   "strip_10_outer": 80.23402454781575,
+   "strip_10_side+Z": 97.08987713379689,
+   "strip_10_side-Z": 97.08987713379689
+  }
+ },
+ "reach_deg": {
+  "production": {
+   "outer": 11.907548502855462,
+   "side+Z": 17.87047717478123,
+   "side-Z": 11.260043793853612
+  },
+  "corner (contact lines)": {
+   "outer": null,
+   "side+Z": 0.00045058759400262716,
+   "side-Z": 0.00045058759400262716
+  },
+  "corner (geometric footprint)": {
+   "outer": 1.4269250286063198,
+   "side+Z": 0.00045058759400262716,
+   "side-Z": 0.00045058759400262716
+  }
+ }
+}

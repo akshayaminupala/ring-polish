@@ -1,0 +1,53 @@
+<mujoco model="ring_polish_feasibility">
+  <!-- Small timestep: the ring is tiny (mm-scale, 3 g) and the wheel rim moves fast. -->
+  <option timestep="0.0001" integrator="implicitfast" gravity="0 0 -9.81"/>
+
+  <asset>
+    <!-- STL files are in mm; scale converts them to metres. -->
+    <mesh name="band" file="band.stl" scale="0.001 0.001 0.001" inertia="exact"/>
+    <mesh name="head" file="head.stl" scale="0.001 0.001 0.001" inertia="exact"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 -0.3 0.6" dir="0 0.4 -1"/>
+
+    <!-- Polishing wheel: centre at z=0.2, spins about the world Y axis
+         (like a bench grinder). Radius 50 mm, half-thickness 10 mm. -->
+    <body name="wheel" pos="0 0 0.2">
+      <joint name="wheel_hinge" type="hinge" axis="0 1 0" damping="0"/>
+      <!-- A cylinder's axis is its local Z; euler rotates it onto world Y.
+           priority=1: use the wheel's friction (0.5) instead of max(wheel, ring). -->
+      <geom name="wheel_geom" type="cylinder" size="0.05 0.01" euler="90 0 0"
+            mass="0.5" friction="0.5 0.005 0.0001" priority="1" rgba="0.6 0.6 0.7 1"/>
+      <!-- A stripe so you can see it spin in the viewer. -->
+      <geom type="box" size="0.045 0.0101 0.002" contype="0" conaffinity="0" mass="0" rgba="0.9 0.2 0.2 1"/>
+    </body>
+
+    <!-- Mocap body: a "ghost" target that we move directly from Python.
+         Rotation (90 deg about X) maps ring-local Z (finger hole) to world -Y,
+         i.e. parallel to the wheel axle, and ring-local +Y (stone) to world +Z (up).
+         So the bottom of the band (away from the stone) faces the wheel's top rim.
+         z = 0.2 (axle) + 0.05 (wheel radius) + 0.00975 (band outer radius) + 0.002 gap -->
+    <body name="target" mocap="true" pos="0 0 0.26175" quat="0.7071068 0.7071068 0 0">
+      <geom type="sphere" size="0.0005" contype="0" conaffinity="0" rgba="0 1 0 0.5"/>
+    </body>
+
+    <!-- The ring: one free body, two collision meshes. -->
+    <body name="ring" pos="0 0 0.26175" quat="0.7071068 0.7071068 0 0">
+      <freejoint name="ring_free"/>
+      <geom name="band_geom" type="mesh" mesh="band" mass="0.002622" rgba="0.95 0.8 0.3 1"/>
+      <geom name="head_geom" type="mesh" mesh="head" mass="0.000378" rgba="0.95 0.6 0.2 1"/>
+    </body>
+  </worldbody>
+
+  <equality>
+    <!-- Weld glues the ring to the mocap target with a stiff spring-damper.
+         solref timeconst 0.002 s = stiff (default 0.02 would be very squishy). -->
+    <weld name="hold" body1="target" body2="ring" solref="0.002 1"/>
+  </equality>
+
+  <actuator>
+    <!-- Velocity servo: torque = kv * (ctrl - wheel_speed). ctrl is in rad/s. -->
+    <velocity name="wheel_motor" joint="wheel_hinge" kv="1" ctrlrange="-400 400" forcerange="-5 5"/>
+  </actuator>
+</mujoco>

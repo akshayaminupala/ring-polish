@@ -1,0 +1,168 @@
+{
+  "mean_MPa_m": 23.48942936601744,
+  "cv": 0.9260578326888839,
+  "pct_within_20": 4.934340158580178,
+  "pct_ge_half_mean": 58.66503555613551,
+  "pct_reached": 97.75675294878755,
+  "hot_area_pct": {
+    "1.5": 35.754733398807616,
+    "2.0": 26.318437348354358
+  },
+  "per_face": {
+    "outer face": {
+      "mean_x": 0.5961389344485365,
+      "cv": 0.9758748628320181,
+      "pct_ge_half": 51.9470503311267,
+      "pct_within20": 7.380764179666035
+    },
+    "+Z side face": {
+      "mean_x": 1.2821893859638243,
+      "cv": 0.7759268158851237,
+      "pct_ge_half": 64.90870848003648,
+      "pct_within20": 4.471136267656096
+    },
+    "-Z side face": {
+      "mean_x": 1.2851710198353128,
+      "cv": 0.7737712382061781,
+      "pct_ge_half": 64.96642554193268,
+      "pct_within20": 2.773351989928859
+    },
+    "shoulders (+-45 deg of stone, incl. bridge)": {
+      "mean_x": 0.024927464854153803,
+      "cv": 2.2526688946164324,
+      "pct_ge_half": 0.0,
+      "pct_within20": 0.0
+    }
+  },
+  "pressure": {
+    "outer": {
+      "mean_pressure_MPa": 1.009060364345854,
+      "p99_pressure_MPa": 2.3271390465040387,
+      "median_patch_span_deg": 60.38195481177533
+    },
+    "side+Z": {
+      "mean_pressure_MPa": 0.5641950046983161,
+      "p99_pressure_MPa": 1.189307120885049,
+      "median_patch_span_deg": 82.82261669927337
+    },
+    "side-Z": {
+      "mean_pressure_MPa": 0.567721013202513,
+      "p99_pressure_MPa": 1.222016231056562,
+      "median_patch_span_deg": 82.35081427437348
+    }
+  },
+  "hot_spots": {
+    "1.5": [
+      {
+        "face": "outer",
+        "from_deg": 104.3,
+        "to_deg": 118.7,
+        "peak_x_mean": 3.02,
+        "area_mm2": 4.44,
+        "dominant_phase": "probe",
+        "dominant_share": 0.71
+      },
+      {
+        "face": "outer",
+        "from_deg": 240.6,
+        "to_deg": 255.9,
+        "peak_x_mean": 3.12,
+        "area_mm2": 4.72,
+        "dominant_phase": "probe",
+        "dominant_share": 0.69
+      },
+      {
+        "face": "side+Z",
+        "from_deg": 0.0,
+        "to_deg": 105.9,
+        "peak_x_mean": 3.07,
+        "area_mm2": 24.95,
+        "dominant_phase": "probe",
+        "dominant_share": 0.65
+      },
+      {
+        "face": "side+Z",
+        "from_deg": 254.0,
+        "to_deg": 360.0,
+        "peak_x_mean": 3.12,
+        "area_mm2": 24.98,
+        "dominant_phase": "probe",
+        "dominant_share": 0.64
+      },
+      {
+        "face": "side-Z",
+        "from_deg": 0.0,
+        "to_deg": 105.6,
+        "peak_x_mean": 3.12,
+        "area_mm2": 24.88,
+        "dominant_phase": "probe",
+        "dominant_share": 0.65
+      },
+      {
+        "face": "side-Z",
+        "from_deg": 253.5,
+        "to_deg": 360.0,
+        "peak_x_mean": 3.12,
+        "area_mm2": 25.09,
+        "dominant_phase": "probe",
+        "dominant_share": 0.64
+      }
+    ],
+    "2.0": [
+      {
+        "face": "outer",
+        "from_deg": 111.8,
+        "to_deg": 116.6,
+        "peak_x_mean": 3.02,
+        "area_mm2": 1.5,
+        "dominant_phase": "probe",
+        "dominant_share": 0.77
+      },
+      {
+        "face": "outer",
+        "from_deg": 242.3,
+        "to_deg": 255.6,
+        "peak_x_mean": 3.12,
+        "area_mm2": 4.07,
+        "dominant_phase": "probe",
+        "dominant_share": 0.67
+      },
+      {
+        "face": "side+Z",
+        "from_deg": 0.0,
+        "to_deg": 86.1,
+        "peak_x_mean": 3.07,
+        "area_mm2": 20.29,
+        "dominant_phase": "probe",
+        "dominant_share": 0.64
+      },
+      {
+        "face": "side+Z",
+        "from_deg": 274.0,
+        "to_deg": 360.0,
+        "peak_x_mean": 3.12,
+        "area_mm2": 20.27,
+        "dominant_phase": "probe",
+        "dominant_share": 0.64
+      },
+      {
+        "face": "side-Z",
+        "from_deg": 0.0,
+        "to_deg": 86.0,
+        "peak_x_mean": 3.12,
+        "area_mm2": 20.27,
+        "dominant_phase": "probe",
+        "dominant_share": 0.65
+      },
+      {
+        "face": "side-Z",
+        "from_deg": 273.8,
+        "to_deg": 360.0,
+        "peak_x_mean": 3.12,
+        "area_mm2": 20.32,
+        "dominant_phase": "probe",
+        "dominant_share": 0.64
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "force": {
+    "outer": {
+      "polishing_filtered_pct_outside": 0.0,
+      "polishing_raw_pct_outside": 0.0,
+      "polishing_steps": 122485,
+      "incl_ramp_in_filtered_pct_outside": 15.353212991589377,
+      "incl_ramp_in_raw_pct_outside": 15.289385326285695,
+      "incl_ramp_in_steps": 150405,
+      "polish_filt_mean": 7.49839767563375,
+      "polish_filt_std": 0.18402190010983227,
+      "polish_filt_min": 6.8761,
+      "polish_filt_max": 8.1793,
+      "polish_raw_std": 0.2133801038702127,
+      "polish_raw_min": 6.7459,
+      "polish_raw_max": 8.871,
+      "polish_time_s": 12.2485
+    },
+    "side_pos": {
+      "polishing_filtered_pct_outside": 0.0,
+      "polishing_raw_pct_outside": 0.0,
+      "polishing_steps": 222754,
+      "incl_ramp_in_filtered_pct_outside": 7.310965430188525,
+      "incl_ramp_in_raw_pct_outside": 7.261696323140193,
+      "incl_ramp_in_steps": 245590,
+      "polish_filt_mean": 7.4974515272453015,
+      "polish_filt_std": 0.10667406948674113,
+      "polish_filt_min": 6.8888,
+      "polish_filt_max": 7.8208,
+      "polish_raw_std": 0.11091077204004725,
+      "polish_raw_min": 6.82,
+      "polish_raw_max": 7.8501,
+      "polish_time_s": 22.2754
+    },
+    "side_neg": {
+      "polishing_filtered_pct_outside": 0.0,
+      "polishing_raw_pct_outside": 0.0,
+      "polishing_steps": 223407,
+      "incl_ramp_in_filtered_pct_outside": 7.289796316306882,
+      "incl_ramp_in_raw_pct_outside": 7.237392653737722,
+      "incl_ramp_in_steps": 246166,
+      "polish_filt_mean": 7.497590856150432,
+      "polish_filt_std": 0.09739076803996272,
+      "polish_filt_min": 7.0254,
+      "polish_filt_max": 7.8401,
+      "polish_raw_std": 0.10122634297536744,
+      "polish_raw_min": 6.9384,
+      "polish_raw_max": 7.8501,
+      "polish_time_s": 22.340700000000002
+    }
+  },
+  "force_all": {
+    "polishing_filtered_pct_outside": 0.0,
+    "polishing_raw_pct_outside": 0.0,
+    "incl_ramp_in_filtered_pct_outside": 9.186481271830585,
+    "incl_ramp_in_raw_pct_outside": 9.132600702938982
+  },
+  "prong": {
+    "outer": {
+      "steps": 1200,
+      "time_ms": 120.00000000000001,
+      "peak_raw_N": 0.1766,
+      "peak_filt_N": 0.1013,
+      "phases": [
+        "probe_A",
+        "probe_B"
+      ],
+      "only_in_probes": true
+    },
+    "side_pos": {
+      "steps": 2361,
+      "time_ms": 236.1,
+      "peak_raw_N": 0.3276,
+      "peak_filt_N": 0.1723,
+      "phases": [
+        "backoff_A",
+        "backoff_B",
+        "probe_A",
+        "probe_B"
+      ],
+      "only_in_probes": true
+    },
+    "side_neg": {
+      "steps": 2317,
+      "time_ms": 231.70000000000002,
+      "peak_raw_N": 0.3375,
+      "peak_filt_N": 0.175,
+      "phases": [
+        "backoff_A",
+        "probe_A",
+        "probe_B"
+      ],
+      "only_in_probes": true
+    }
+  },
+  "head_zone_deg": {
+    "outer": [
+      120.854,
+      238.926
+    ],
+    "side_pos": [
+      290.819,
+      69.177
+    ],
+    "side_neg": [
+      110.823,
+      248.469
+    ]
+  },
+  "head_zone_width_deg": {
+    "outer": 118.07199999999999,
+    "side_pos": 138.358,
+    "side_neg": 137.64600000000002
+  },
+  "coverage": {
+    "outer face": {
+      "area_mm2": 111.69267698836568,
+      "covered_mm2": 91.6014776638835,
+      "pct": 82.01207109882867
+    },
+    "+Z side face": {
+      "area_mm2": 91.41797762892867,
+      "covered_mm2": 73.04182776852997,
+      "pct": 79.8987569655187
+    },
+    "-Z side face": {
+      "area_mm2": 91.41797762892867,
+      "covered_mm2": 72.82239564664039,
+      "pct": 79.65872526980533
+    },
+    "shoulders (+-45 deg of stone, incl. bridge)": {
+      "area_mm2": 91.36270569536089,
+      "covered_mm2": 27.910511176077073,
+      "pct": 30.54912938890149
+    },
+    "inner face (finger side)": {
+      "area_mm2": 94.74288209235901,
+      "covered_mm2": 0.0,
+      "pct": 0.0
+    },
+    "all exterior band surface": {
+      "area_mm2": 301.28724958829156,
+      "covered_mm2": 237.46570107905384,
+      "pct": 78.81704300581929
+    },
+    "_reach_outer": [
+      153.3684276224143,
+      206.70601035946956
+    ],
+    "_reach_side+Z": [
+      155.07234972875278,
+      204.572514941861
+    ],
+    "_reach_side-Z": [
+      155.07234972875278,
+      205.53205788065227
+    ]
+  },
+  "coverage_sensitivity": {
+    "0.05": {
+      "outer face": {
+        "area_mm2": 111.69267698836568,
+        "covered_mm2": 91.61515743858234,
+        "pct": 82.02431879050165
+      },
+      "+Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 73.04484089793186,
+        "pct": 79.9020529577076
+      },
+      "-Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 72.91454967384051,
+        "pct": 79.75953041731601
+      },
+      "shoulders (+-45 deg of stone, incl. bridge)": {
+        "area_mm2": 91.36270569536089,
+        "covered_mm2": 28.01080824649933,
+        "pct": 30.658908395180806
+      },
+      "inner face (finger side)": {
+        "area_mm2": 94.74288209235901,
+        "covered_mm2": 0.0,
+        "pct": 0.0
+      },
+      "all exterior band surface": {
+        "area_mm2": 301.28724958829156,
+        "covered_mm2": 237.57454801035473,
+        "pct": 78.85317030010394
+      },
+      "_reach_outer": [
+        153.3684276224143,
+        206.70601035946956
+      ],
+      "_reach_side+Z": [
+        155.08224044133001,
+        204.572514941861
+      ],
+      "_reach_side-Z": [
+        155.07234972875278,
+        205.10522172776373
+      ]
+    },
+    "0.3": {
+      "outer face": {
+        "area_mm2": 111.69267698836568,
+        "covered_mm2": 83.83649659344873,
+        "pct": 75.05997604675682
+      },
+      "+Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 70.44733653255422,
+        "pct": 77.06070333179366
+      },
+      "-Z side face": {
+        "area_mm2": 91.41797762892867,
+        "covered_mm2": 70.46569069634991,
+        "pct": 77.0807805247832
+      },
+      "shoulders (+-45 deg of stone, incl. bridge)": {
+        "area_mm2": 91.36270569536089,
+        "covered_mm2": 15.698775506738892,
+        "pct": 17.182914392974272
+      },
+      "inner face (finger side)": {
+        "area_mm2": 94.74288209235901,
+        "covered_mm2": 0.0,
+        "pct": 0.0
+      },
+      "all exterior band surface": {
+        "area_mm2": 301.28724958829156,
+        "covered_mm2": 224.74952382235284,
+        "pct": 74.59642720675124
+      },
+      "_reach_outer": [
+        134.2383354384985,
+        215.81698090755032
+      ],
+      "_reach_side+Z": [
+        153.2442866361088,
+        213.75202242164963
+      ],
+      "_reach_side-Z": [
+        146.24797757835037,
+        206.71138437099052
+      ]
+    }
+  }
+}
