@@ -1,6 +1,6 @@
 # Robot ring polishing (Castable take-home, Option 1)
 
-I built a MuJoCo simulation where a robot arm holds your reference ring against a spinning felt wheel and polishes the band and shoulders. It keeps the contact force between 5 and 10 N the whole time and never touches the prongs.
+I built a MuJoCo simulation where a robot arm holds your reference ring against a spinning felt wheel and polishes the band and shoulders. While it's polishing, the contact force stays between 5 and 10 N, and it never touches the prongs.
 
 I picked this option because I'd already worked on the CAD side with Ring Agent, but I had never built a contact simulation or a force controller. It's also the job that's hardest on people right now. Polishing is still done by hand, workers cut their fingers and breathe in the dust, and finishing is over 60% of the labor that goes into a piece of jewelry.
 
@@ -11,9 +11,11 @@ I picked this option because I'd already worked on the CAD side with Ring Agent,
 | | |
 |---|---|
 | Outside of the band polished | 75% |
-| Shoulders polished | 86% (the side faces go right up to the head) |
-| Time the force spent outside 5–10 N while polishing | 0% |
+| Shoulders polished | 69% with the three main passes, 86% after adding the two corner passes (the side faces go right up to the head) |
+| Force outside 5–10 N | 0% while polishing, 2.6% if you include the moment the wheel first touches down |
 | Prong contact | none. At the ends of the main sweeps the head stays about 0.25–0.5 mm from the felt, and 0.79 mm in the corner passes |
+
+production.py runs the three main passes. The two corner passes for the shoulders are a separate script, experiments/corner_pass_sim.py, so the 86% shoulder number needs both.
 
 The only part it can't reach is the bridge under the head and a few millimetres of the outer face right next to it. A 100 mm wheel is just too big to get in there without hitting the prongs.
 
